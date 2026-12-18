@@ -1,0 +1,7 @@
+# Blackwell deployment overlay for requirements-cu124.lock.
+# Install this CUDA build after the upstream lock, without reinstalling that lock.
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128
+torchaudio==2.7.1+cu128
+av==16.1.0
+mlflow-skinny==3.1.4
